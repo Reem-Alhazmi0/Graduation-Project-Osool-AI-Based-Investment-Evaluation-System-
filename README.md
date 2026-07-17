@@ -28,7 +28,7 @@ Tech Stack
 - Backend: Python (FastAPI), Laravel
 - Frontend: Vue.js
 - Machine Learning: Python (Scikit-learn/Pandas)
-- Database: MySQL
+- Database: sqllite
 - Design: Figma
 
 Project Structure
