@@ -1,4 +1,4 @@
-# Osool-AI-Based-Investment-Evaluation-System-
+# Osool-AI-Based-Investment-Evaluation-System
 Osool – AI-Based Investment Evaluation System
 
 Osool is a full-stack web platform designed to support government entities in evaluating investment opportunities by replacing manual, time-consuming assessments with data-driven AI insights.
