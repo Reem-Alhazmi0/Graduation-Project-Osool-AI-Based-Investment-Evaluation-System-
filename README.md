@@ -1,4 +1,4 @@
-# Graduation-Project-Osool-AI-Based-Investment-Evaluation-System-
+# Osool-AI-Based-Investment-Evaluation-System-
 Osool – AI-Based Investment Evaluation System
 
 Osool is a full-stack web platform designed to support government entities in evaluating investment opportunities by replacing manual, time-consuming assessments with data-driven AI insights.
@@ -32,7 +32,8 @@ Tech Stack
 - Design: Figma
 
 Project Structure
-- src: Evaluation model source code and demo (https://drive.google.com/drive/folders/10U7livihPG57pE9Q61RHyhXgk-SQniBM).
-- data: Raw datasets used for the evaluation model.
 - image: Osool project poster.
+- data: Raw datasets used for the evaluation model.
+- src: Evaluation model source code and demo (https://drive.google.com/drive/folders/10U7livihPG57pE9Q61RHyhXgk-SQniBM).
+
 Developed as a Graduation Project at Umm Al-Qura University (2024-2025).
