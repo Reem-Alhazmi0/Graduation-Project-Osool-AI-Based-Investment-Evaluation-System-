@@ -33,7 +33,6 @@ Tech Stack
 
 Project Structure
 - src: Full-stack source code (Laravel, Vue.js, FastAPI).
-- docs: Project documentation and final analytical report.
 - data: Raw datasets used for the evaluation model.
-- image: Project poster.
+- image: Osool project poster.
 Developed as a Graduation Project at Umm Al-Qura University (2024-2025).
