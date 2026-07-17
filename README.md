@@ -29,7 +29,7 @@ Tech Stack
 - Frontend: Vue.js
 - Machine Learning: Python (Scikit-learn/Pandas)
 - Database: sqllite
-- Design: Figma
+- UX/UI: Figma
 
 Project Structure
 - image: Osool project poster.
