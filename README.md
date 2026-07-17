@@ -32,7 +32,7 @@ Tech Stack
 - Design: Figma
 
 Project Structure
-- src: Full-stack source code (Laravel, Vue.js, FastAPI).
+- src: Evaluation model source code and demo (https://drive.google.com/drive/folders/10U7livihPG57pE9Q61RHyhXgk-SQniBM).
 - data: Raw datasets used for the evaluation model.
 - image: Osool project poster.
 Developed as a Graduation Project at Umm Al-Qura University (2024-2025).
