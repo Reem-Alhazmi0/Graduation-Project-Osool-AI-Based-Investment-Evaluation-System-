@@ -11,7 +11,7 @@ This project was developed as a collaborative graduation project (2024-2025) by 
 - Ghadeer Alharbi
 - Amal Tumayhi
 - Waad Kado
-Supervised by: Ahmad Subahi
+- Supervised by: Ahmad Subahi
 
 My Contributions
 As a core team member, I was responsible for:
