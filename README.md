@@ -34,6 +34,6 @@ Tech Stack
 Project Structure
 - image: Osool project poster.
 - data: Raw datasets used for the evaluation model.
-- src: Evaluation model source code and demo (https://drive.google.com/drive/folders/10U7livihPG57pE9Q61RHyhXgk-SQniBM).
+- src:  Demo Video (https://drive.google.com/drive/folders/10U7livihPG57pE9Q61RHyhXgk-SQniBM).
 
 Developed as a Graduation Project at Umm Al-Qura University (2024-2025).
